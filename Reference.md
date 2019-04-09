@@ -6,4 +6,6 @@ https://yihui.name/knitr/options/#cache
 
 [Python In R](https://rstudio.github.io/reticulate/reference/repl_python.html)
 
+[Python and R bridge](https://code.likeagirl.io/walking-the-python-r-bridge-66b63bab0fbd)
+
 Notes
