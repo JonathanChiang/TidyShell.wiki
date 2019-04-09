@@ -8,4 +8,6 @@ https://yihui.name/knitr/options/#cache
 
 [Python and R bridge](https://code.likeagirl.io/walking-the-python-r-bridge-66b63bab0fbd)
 
+[Zeromq numpy serialization](https://pyzmq.readthedocs.io/en/latest/serialization.html)
+
 Notes
