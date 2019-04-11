@@ -12,6 +12,7 @@ https://yihui.name/knitr/options/#cache
 
 Notes
 
+```
 import json
 
 with open("test.json", 'w') as f:
@@ -27,3 +28,4 @@ library(readr)
 jsonlite::write_json(sample, "test2.json")
 with open("test2.json", 'r') as f:
     sample2 = json.load(f)
+```
