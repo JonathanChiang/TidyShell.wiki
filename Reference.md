@@ -11,3 +11,19 @@ https://yihui.name/knitr/options/#cache
 [Zeromq numpy serialization](https://pyzmq.readthedocs.io/en/latest/serialization.html)
 
 Notes
+
+import json
+
+with open("test.json", 'w') as f:
+    json.dump(sample, f) 
+library(jsonlite)
+
+sample = jsonlite::fromJSON("test.json") 
+R to Python:
+
+library(jsonlite)
+library(readr)
+
+jsonlite::write_json(sample, "test2.json")
+with open("test2.json", 'r') as f:
+    sample2 = json.load(f)
