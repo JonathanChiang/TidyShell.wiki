@@ -20,6 +20,8 @@ conduit <<- reticulate::import("conduit_py", delay_load = TRUE)
 
 * Object conduit: Common options are csv, json, hdf5, parquet, and feather
 
+* reticulate can take care of a number of things: mostly passing data structures around. For models sklearn ones work well with: 1) creating model in Python,saving, and then loading in R, 2) Creating model in Python and then accessing in R, 3) Creating model in Python with data from R and then accessing in R, 4) Transferring model object from Py to R and then creating in R, 5) Creating Python model completely in R.
+
 Notes
 
 ```
