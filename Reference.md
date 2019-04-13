@@ -10,6 +10,16 @@ https://yihui.name/knitr/options/#cache
 
 [Zeromq numpy serialization](https://pyzmq.readthedocs.io/en/latest/serialization.html)
 
+conduit <<- reticulate::import("conduit_py", delay_load = TRUE)
+
+* Build TidyShell REPL to connect R and Python: Will have a conduit for passing objects (first dictionaries and dataframes) between the languages.
+
+* Build Atom-based IDE on top of TidyShell
+
+* Objects with metadata: For example if I create a dictionary in python, like you have. When I call that dictionary in R, there will be an additional entry in the dictionary, which is the code and object history as a separate key/value.
+
+* Object conduit: Common options are csv, json, hdf5, parquet, and feather
+
 Notes
 
 ```
