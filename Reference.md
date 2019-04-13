@@ -1,16 +1,16 @@
 ## High Level Goals
 
-* Build TidyShell REPL to connect R and Python: Will have a conduit for passing objects (first dictionaries and dataframes) between the languages.
+* Build TidyShell REPL to connect R and Python: The conduit will allow objects to pass between the two.
 
 * Build Atom-based IDE on top of TidyShell
 
-* Objects with metadata: For example if I create a dictionary in python, like you have. When I call that dictionary in R, there will be an additional entry in the dictionary, which is the code and object history as a separate key/value.
+## Stretch Goals
 
-* Object conduit: Common options are csv, json, hdf5, parquet, and feather
+* Objects with metadata: Attach an object's history to it that can be accessed when it is transferred to another language. 
 
-conduit <- reticulate::import("conduit_py", delay_load = TRUE)
+* Access objects from either an R or Python process when both are running.
 
-[Create A Python REPL](https://www.youtube.com/watch?v=uSmOry4PY0Q)
+## Resources
 
 https://stackoverflow.com/questions/4458701/how-to-get-the-list-of-all-initialized-objects-and-function-definitions-alive-in
 
@@ -20,11 +20,29 @@ https://github.com/randy3k/radian
 
 https://rpy2.readthedocs.io/en/version_2.8.x/rinterface.html
 
+[Create A Python REPL](https://www.youtube.com/watch?v=uSmOry4PY0Q)
+
 [Zeromq numpy serialization](https://pyzmq.readthedocs.io/en/latest/serialization.html)
 
-* reticulate can take care of a number of things: mostly passing data structures around. For models sklearn ones work well with: 1) creating model in Python,saving, and then loading in R, 2) Creating model in Python and then accessing in R, 3) Creating model in Python with data from R and then accessing in R, 4) Transferring model object from Py to R and then creating in R, 5) Creating Python model completely in R.
+Transferring objects between R and Python: Common options are csv, json, hdf5, parquet, and feather
 
-Notes
+reticulate can take care of a number of things - mostly passing data structures around. Tests for transfer of models:
+
+* creating model in X, writing to disk, and then loading in Y
+
+* Creating model in X and then accessing in Y
+
+* Creating model in X with data from Y and then accessing in Y
+
+* Transferring model object from X to Y and then creating in Y
+
+* Creating X model completely in Y.
+
+## Notes
+
+```
+conduit <- reticulate::import("conduit_py", delay_load = TRUE)
+```
 
 Dictionary Transfer
 
