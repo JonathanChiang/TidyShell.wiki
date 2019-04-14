@@ -16,6 +16,8 @@ using models between r and python, r libraries that are stats based that can’t
 
 ## Resources
 
+https://bitbucket.org/rpy2/rpy2/issues/533/running-rpy2-gives-me-the-error
+
 https://stackoverflow.com/questions/4458701/how-to-get-the-list-of-all-initialized-objects-and-function-definitions-alive-in
 
 https://bitbucket.org/rpy2/rpy2/issues/533/running-rpy2-gives-me-the-error
