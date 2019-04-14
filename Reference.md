@@ -1,3 +1,7 @@
+## To Do
+
+using models between r and python, r libraries that are stats based that can’t be used in python with scikit wrapper, tidymodels parsnip random forest in python
+
 ## High Level Goals
 
 * Build TidyShell REPL to connect R and Python: The conduit will allow objects to pass between the two.
