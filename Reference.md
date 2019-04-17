@@ -1,7 +1,3 @@
-## To Do
-
-using models between r and python, r libraries that are stats based that can’t be used in python with scikit wrapper, tidymodels parsnip random forest in python
-
 ## High Level Goals
 
 * Build TidyShell REPL to connect R and Python: The conduit will allow objects to pass between the two.
@@ -16,17 +12,13 @@ using models between r and python, r libraries that are stats based that can’t
 
 ## Resources
 
-https://bitbucket.org/rpy2/rpy2/issues/533/running-rpy2-gives-me-the-error
+https://github.com/randy3k/radian | [Create A Python REPL](https://www.youtube.com/watch?v=uSmOry4PY0Q) | https://github.com/JaDogg/expressPython | https://github.blog/2016-08-19-building-your-first-atom-plugin/
 
 https://stackoverflow.com/questions/4458701/how-to-get-the-list-of-all-initialized-objects-and-function-definitions-alive-in
 
 https://bitbucket.org/rpy2/rpy2/issues/533/running-rpy2-gives-me-the-error
 
-https://github.com/randy3k/radian
-
 https://rpy2.readthedocs.io/en/version_2.8.x/rinterface.html
-
-[Create A Python REPL](https://www.youtube.com/watch?v=uSmOry4PY0Q)
 
 [Zeromq numpy serialization](https://pyzmq.readthedocs.io/en/latest/serialization.html)
 
