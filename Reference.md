@@ -12,6 +12,10 @@
 
 ## Resources
 
+ZeroMQ as a dependency for a REPL
+
+https://github.com/prompt-toolkit/python-prompt-toolkit
+
 https://github.com/randy3k/radian | [Create A Python REPL](https://www.youtube.com/watch?v=uSmOry4PY0Q) | https://github.com/JaDogg/expressPython | https://github.blog/2016-08-19-building-your-first-atom-plugin/
 
 https://stackoverflow.com/questions/4458701/how-to-get-the-list-of-all-initialized-objects-and-function-definitions-alive-in
