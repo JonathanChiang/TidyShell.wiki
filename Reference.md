@@ -16,8 +16,6 @@ ZeroMQ as a dependency for a REPL
 
 https://github.com/prompt-toolkit/python-prompt-toolkit
 
-https://github.com/randy3k/radian | [Create A Python REPL](https://www.youtube.com/watch?v=uSmOry4PY0Q) | https://github.com/JaDogg/expressPython | https://github.blog/2016-08-19-building-your-first-atom-plugin/
-
 https://stackoverflow.com/questions/4458701/how-to-get-the-list-of-all-initialized-objects-and-function-definitions-alive-in
 
 https://bitbucket.org/rpy2/rpy2/issues/533/running-rpy2-gives-me-the-error
@@ -39,6 +37,16 @@ reticulate can take care of a number of things - mostly passing data structures 
 * Transferring model object from X to Y and then creating in Y
 
 * Creating X model completely in Y.
+
+## GUI
+
+https://python-prompt-toolkit.readthedocs.io/en/master/pages/tutorials/repl.html
+
+https://github.com/litxio/ptghci
+https://github.com/randy3k/radian
+https://github.com/JaDogg/expressPython 
+[Create A Python REPL](https://www.youtube.com/watch?v=uSmOry4PY0Q)
+https://github.blog/2016-08-19-building-your-first-atom-plugin/
 
 ## Notes
 
