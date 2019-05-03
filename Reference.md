@@ -43,9 +43,13 @@ reticulate can take care of a number of things - mostly passing data structures 
 https://python-prompt-toolkit.readthedocs.io/en/master/pages/tutorials/repl.html
 
 https://github.com/litxio/ptghci
+
 https://github.com/randy3k/radian
-https://github.com/JaDogg/expressPython 
+
+https://github.com/JaDogg/expressPython
+ 
 [Create A Python REPL](https://www.youtube.com/watch?v=uSmOry4PY0Q)
+
 https://github.blog/2016-08-19-building-your-first-atom-plugin/
 
 ## Notes
