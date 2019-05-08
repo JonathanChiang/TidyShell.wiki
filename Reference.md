@@ -40,6 +40,8 @@ reticulate can take care of a number of things - mostly passing data structures 
 
 ## GUI
 
+https://opensource.com/article/19/4/interprocess-communication-linux-networking
+
 https://python-prompt-toolkit.readthedocs.io/en/master/pages/tutorials/repl.html
 
 https://github.com/litxio/ptghci
