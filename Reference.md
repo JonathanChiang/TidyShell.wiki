@@ -40,6 +40,7 @@ reticulate can take care of a number of things - mostly passing data structures 
 
 ## GUI
 
+zmq protocol
 
 https://opensource.com/article/19/4/interprocess-communication-linux-networking
 
