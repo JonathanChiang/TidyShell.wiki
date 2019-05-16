@@ -1,32 +1,18 @@
-## High Level Goals
-
-* Build TidyShell REPL to connect R and Python: The conduit will allow objects to pass between the two.
-
-* Build Atom-based IDE on top of TidyShell
-
-## Stretch Goals
-
-* Objects with metadata: Attach an object's history to it that can be accessed when it is transferred to another language. 
-
-* Access objects from either an R or Python process when both are running.
-
 ## Resources
 
-ZeroMQ as a dependency for a REPL
+`conduit <- reticulate::import("conduit_py", delay_load = TRUE)`
 
-https://github.com/prompt-toolkit/python-prompt-toolkit
+ZeroMQ: [Zero mq numpy serialization](https://pyzmq.readthedocs.io/en/latest/serialization.html)
+
+https://opensource.com/article/19/4/interprocess-communication-linux-networking
+
+https://github.blog/2016-08-19-building-your-first-atom-plugin/
 
 https://stackoverflow.com/questions/4458701/how-to-get-the-list-of-all-initialized-objects-and-function-definitions-alive-in
 
-https://bitbucket.org/rpy2/rpy2/issues/533/running-rpy2-gives-me-the-error
+Transferring objects between R and Python on disk: csv, json, hdf5, parquet, feather.
 
-https://rpy2.readthedocs.io/en/version_2.8.x/rinterface.html
-
-[Zeromq numpy serialization](https://pyzmq.readthedocs.io/en/latest/serialization.html)
-
-Transferring objects between R and Python: Common options are csv, json, hdf5, parquet, and feather
-
-reticulate can take care of a number of things - mostly passing data structures around. Tests for transfer of models:
+reticulate & rchitect can take care of passing data structures around. Tests for transfer of models:
 
 * creating model in X, writing to disk, and then loading in Y
 
@@ -38,29 +24,7 @@ reticulate can take care of a number of things - mostly passing data structures 
 
 * Creating X model completely in Y.
 
-## GUI
-
-zmq protocol
-
-https://opensource.com/article/19/4/interprocess-communication-linux-networking
-
-https://python-prompt-toolkit.readthedocs.io/en/master/pages/tutorials/repl.html
-
-https://github.com/litxio/ptghci
-
-https://github.com/randy3k/radian
-
-https://github.com/JaDogg/expressPython
- 
-[Create A Python REPL](https://www.youtube.com/watch?v=uSmOry4PY0Q)
-
-https://github.blog/2016-08-19-building-your-first-atom-plugin/
-
 ## Notes
-
-```
-conduit <- reticulate::import("conduit_py", delay_load = TRUE)
-```
 
 Dictionary Transfer
 
