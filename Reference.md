@@ -1,5 +1,7 @@
 ## Resources
 
+pytorch mnist model built in python and serialized to R
+
 ZeroMQ: [Zero mq numpy serialization](https://pyzmq.readthedocs.io/en/latest/serialization.html)
 
 https://opensource.com/article/19/4/interprocess-communication-linux-networking
