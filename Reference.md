@@ -10,18 +10,6 @@ https://stackoverflow.com/questions/4458701/how-to-get-the-list-of-all-initializ
 
 Transferring objects between R and Python on disk: csv, json, hdf5, parquet, feather.
 
-reticulate & rchitect can take care of passing data structures around. Tests for transfer of models:
-
-* creating model in X, writing to disk, and then loading in Y
-
-* Creating model in X and then accessing in Y
-
-* Creating model in X with data from Y and then accessing in Y
-
-* Transferring model object from X to Y and then creating in Y
-
-* Creating X model completely in Y.
-
 ## Notes
 
 Dictionary Transfer
