@@ -2,6 +2,8 @@
 
 pytorch mnist model built in python and serialized to R
 
+https://blog.openmined.org/upgrade-to-federated-learning-in-10-lines/
+
 ZeroMQ: [Zero mq numpy serialization](https://pyzmq.readthedocs.io/en/latest/serialization.html)
 
 https://opensource.com/article/19/4/interprocess-communication-linux-networking
