@@ -2,6 +2,9 @@
 
 pytorch mnist model built in python and serialized to R
 
+https://tomaztsql.wordpress.com/2019/05/27/creating-data-frame-using-structure-function-in-r/
+
+sklearn bunch
 
 https://blog.openmined.org/upgrade-to-federated-learning-in-10-lines/
 
