@@ -59,7 +59,8 @@ Let's try doing this in the other direction. I'm going to load a Python model eq
 
 ```
 >>> modelpy = load("clf_iris.joblib") 
->>> preds = modelpy.predict(pd.DataFrame(rc.copy(df_py)).drop(["Species"], axis = 1)) 
+>>> df_pypy = pd.DataFrame(rc.copy(df_py)).drop(["Species"], axis = 1)
+>>> preds = modelpy.predict(df_pypy) 
 >>> exit
 r$> preds = py$modelpy$predict(select(df, -Species))
 ```
