@@ -10,12 +10,13 @@ When you're done open a terminal, type *radian*, and press *Enter* to enter the 
 > radian
 r$>
 ```
+
 Let's start with a simple example: building a regression model on the iris data set.
 
 ```
 r$> df = iris
 r$> mdl = lm(Petal.Width ~ ., data = df) 
-``
+```
 
 To enter Python mode press `ctrl+~`. The terminal will now begin with `>>>`. Then import rchitect as rc as well as numpy and pandas. 
 
