@@ -28,7 +28,7 @@ r$> mdl = lm(Petal.Width ~ ., data = df)
 
 To enter Python mode press `Ctrl + ~`. The terminal will now begin with `>>>`. Then import rchitect as rc as well as numpy and pandas. 
 
-The `r` from reticulate gives Python access to some R objects. `r.df` contains the copy of the iris data set used to create the mdl. However, calling `r.mdl` with throw an error. That's where rchitect comes in. `rc.reval("mdl") will print out information about the model object. For simplicity's sake, let's only access R objects using rchitect. We can add both the data and the model by using rc.reval. Finally, we can make predictions using rchitect's rcall function to call R's predict method.
+The `r` from reticulate gives Python access to some R objects. `r.df` contains the copy of the iris data set used to create the mdl. However, calling `r.mdl` with throw an error. That's where rchitect comes in. `rc.reval("mdl")` will print out information about the model object. For simplicity's sake, let's only access R objects using rchitect. We can add both the data and the model by using rc.reval. Finally, we can make predictions using rchitect's rcall function to call R's predict method.
 
 The `exit` command returns us to the R shell.
 
