@@ -33,7 +33,7 @@ The `r` from reticulate gives Python access to some R objects. `r.df` contains t
 The `exit` command returns us to the R shell.
 
 ```
->>> import rchitect as r
+>>> import rchitect as rc
 >>> import numpy as np
 >>> import pandas as pd
 >>> df_py = rc.reval("df")
