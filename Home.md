@@ -7,3 +7,5 @@ https://towardsdatascience.com/how-to-train-an-image-classifier-in-pytorch-and-u
 https://github.com/pytorch/vision/blob/master/torchvision/datasets/mnist.py
 
 https://blog.openmined.org/upgrade-to-federated-learning-in-10-lines/
+
+[https://blog.openmined.org/encrypted-training-on-mnist/](https://blog.openmined.org/encrypted-training-on-mnist/)
