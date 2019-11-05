@@ -2,6 +2,8 @@ virtual command line
 
 cef python python simple gui eel pyqt5 wxPython
 
+https://jstaf.github.io/2018/03/25/atom-ide.html
+
 [https://blog.eleven-labs.com/en/create-atom-package/](https://blog.eleven-labs.com/en/create-atom-package/)
 
 [http://www.lee-dohm.com/big-book-of-atom/](http://www.lee-dohm.com/big-book-of-atom/)
@@ -17,8 +19,6 @@ cef python python simple gui eel pyqt5 wxPython
 [https://viewsourcecode.org/snaptoken/kilo/index.html](https://viewsourcecode.org/snaptoken/kilo/index.html)
 
 [https://ide.cs50.io/](https://ide.cs50.io/) [https://aws.amazon.com/cloud9/](https://aws.amazon.com/cloud9/)
-
-[https://blog.eleven-labs.com/en/create-atom-package/](https://blog.eleven-labs.com/en/create-atom-package/)
 
 [https://github.com/nikitakit/hydrogen-python](https://github.com/nikitakit/hydrogen-python) [https://github.com/nteract/hydrogen](https://github.com/nteract/hydrogen)
 
