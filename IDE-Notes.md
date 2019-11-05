@@ -14,8 +14,6 @@ https://jstaf.github.io/2018/03/25/atom-ide.html
 
 [https://viewsourcecode.org/snaptoken/kilo/index.html](https://viewsourcecode.org/snaptoken/kilo/index.html)
 
-[https://ide.cs50.io/](https://ide.cs50.io/) [https://aws.amazon.com/cloud9/](https://aws.amazon.com/cloud9/)
-
 [https://github.com/nikitakit/hydrogen-python](https://github.com/nikitakit/hydrogen-python) [https://github.com/nteract/hydrogen](https://github.com/nteract/hydrogen)
 
 [https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module](https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module)
