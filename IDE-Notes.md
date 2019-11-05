@@ -1,7 +1,3 @@
-virtual command line
-
-cef python python simple gui eel pyqt5 wxPython
-
 https://jstaf.github.io/2018/03/25/atom-ide.html
 
 [https://blog.eleven-labs.com/en/create-atom-package/](https://blog.eleven-labs.com/en/create-atom-package/)
@@ -34,18 +30,14 @@ https://jstaf.github.io/2018/03/25/atom-ide.html
 
 [https://docs.python.org/3/using/cmdline.html](https://docs.python.org/3/using/cmdline.html)
 
-[https://github.com/mherrmann/fbs-tutorial](https://github.com/mherrmann/fbs-tutorial) [https://github.com/wxWidgets/Phoenix](https://github.com/wxWidgets/Phoenix)
+[https://github.com/thonny](https://github.com/thonny) 
 
-[https://github.com/enthought/traitsui](https://github.com/enthought/traitsui) [https://socket.io/](https://socket.io/) [https://github.com/rsicher1/SQLize](https://github.com/rsicher1/SQLize) 
+[https://github.com/CountryTk/PyPad](https://github.com/CountryTk/PyPad) 
 
-[https://github.com/thonny](https://github.com/thonny) [https://github.com/CountryTk/PyPad](https://github.com/CountryTk/PyPad) [https://github.com/ColinFay/ronline](https://github.com/ColinFay/ronline)
+[https://github.com/ColinFay/ronline](https://github.com/ColinFay/ronline)
 
 [https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module](https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module)
-
-[https://osf.io/va78n/](https://osf.io/va78n/) [https://www.youtube.com/watch?v=uSmOry4PY0Q](https://www.youtube.com/watch?v=uSmOry4PY0Q)
 
 [https://github.com/randy3k/radian/blob/master/radian/shell.py](https://github.com/randy3k/radian/blob/master/radian/shell.py)
 
 [https://github.com/thonny/thonny/blob/master/thonny/backend.py](https://github.com/thonny/thonny/blob/master/thonny/backend.py)
-
-[https://github.com/jupyter/jupyter_client/blob/f575003e557cdd22b86f7f360e16cc5399656581/jupyter_client/manager.py](https://github.com/jupyter/jupyter_client/blob/f575003e557cdd22b86f7f360e16cc5399656581/jupyter_client/manager.py)
