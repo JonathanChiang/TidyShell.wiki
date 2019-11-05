@@ -10,8 +10,6 @@ https://jstaf.github.io/2018/03/25/atom-ide.html
 
 [https://github.com/CountryTk/PyPad](https://github.com/CountryTk/PyPad)
 
-[https://blog.openmined.org/encrypted-training-on-mnist/](https://blog.openmined.org/encrypted-training-on-mnist/)
-
 [https://github.com/nikitakit/hydrogen-python](https://github.com/nikitakit/hydrogen-python)
 
 [https://github.com/CountryTk/PyPad](https://github.com/CountryTk/PyPad) 
