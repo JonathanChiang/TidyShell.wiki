@@ -12,9 +12,15 @@ https://jstaf.github.io/2018/03/25/atom-ide.html
 
 [https://blog.openmined.org/encrypted-training-on-mnist/](https://blog.openmined.org/encrypted-training-on-mnist/)
 
-[https://viewsourcecode.org/snaptoken/kilo/index.html](https://viewsourcecode.org/snaptoken/kilo/index.html)
+[https://github.com/nikitakit/hydrogen-python](https://github.com/nikitakit/hydrogen-python)
 
-[https://github.com/nikitakit/hydrogen-python](https://github.com/nikitakit/hydrogen-python) [https://github.com/nteract/hydrogen](https://github.com/nteract/hydrogen)
+[https://github.com/CountryTk/PyPad](https://github.com/CountryTk/PyPad) 
+
+[https://github.com/randy3k/radian/blob/master/radian/shell.py](https://github.com/randy3k/radian/blob/master/radian/shell.py)
+
+[https://github.com/thonny/thonny/blob/master/thonny/backend.py](https://github.com/thonny/thonny/blob/master/thonny/backend.py)
+
+[https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module](https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module)
 
 [https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module](https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module)
 
@@ -24,18 +30,4 @@ https://jstaf.github.io/2018/03/25/atom-ide.html
 
 [https://www.pythonforbeginners.com/os/subprocess-for-system-administrators](https://www.pythonforbeginners.com/os/subprocess-for-system-administrators)
 
-[https://www.saltycrane.com/blog/2008/09/how-get-stdout-and-stderr-using-python-subprocess-module/](https://www.saltycrane.com/blog/2008/09/how-get-stdout-and-stderr-using-python-subprocess-module/)
-
-[https://docs.python.org/3/using/cmdline.html](https://docs.python.org/3/using/cmdline.html)
-
-[https://github.com/thonny](https://github.com/thonny) 
-
-[https://github.com/CountryTk/PyPad](https://github.com/CountryTk/PyPad) 
-
-[https://github.com/ColinFay/ronline](https://github.com/ColinFay/ronline)
-
-[https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module](https://stackoverflow.com/questions/31479663/open-a-python-process-using-pythons-subprocess-module)
-
-[https://github.com/randy3k/radian/blob/master/radian/shell.py](https://github.com/randy3k/radian/blob/master/radian/shell.py)
-
-[https://github.com/thonny/thonny/blob/master/thonny/backend.py](https://github.com/thonny/thonny/blob/master/thonny/backend.py)
+[https://www.saltycrane.com/blog/2008/09/how-get-stdout-and-stderr-using-python-subprocess-module/](https://www.saltycrane.com/blog/2008/09/how-get-stdout-and-stderr-using-python-subprocess-module/))
