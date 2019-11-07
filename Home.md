@@ -1,4 +1,6 @@
- https://github.com/replit/prybar
+knitr & rmarkdown deep dive
+
+https://github.com/replit/prybar
 
 https://pytorch.org/tutorials/beginner/data_loading_tutorial.html
 
